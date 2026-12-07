@@ -21,6 +21,7 @@ SRC_URI += "file://auth_timeout_retry_logic_2.11.patch \
             file://increase_wpa_ctrl_return_buffer_2.11.patch \
             file://suppress_no_eap_session_id_log_2.11.patch \
             file://roaming_threshold_2.11.patch \
+            file://wnm-use-standard-bss-selection_2.11.patch \
             file://wifi_sanity_checker.sh \
 	   "
 do_configure:append () {
